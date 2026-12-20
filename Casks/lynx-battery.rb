@@ -1,8 +1,8 @@
 # Homebrew cask for Lynx Battery. release.sh fills in the version and checksum
 # and pushes the result to the tap repository as Casks/lynx-battery.rb.
 cask "lynx-battery" do
-  version "1.2.5"
-  sha256 "948feffd83f62c1a11ab641f1b92bd177e45604bd979796f3d8d2513a7f3756f"
+  version "1.2.6"
+  sha256 "0dd7fa34c089b303f1b286c8f398975399a6a7357fe45304ef2ed7c60eb89343"
 
   url "https://github.com/Mansfera/lynx-battery/releases/download/v#{version}/Lynx-Battery-#{version}.dmg"
   name "Lynx Battery"
